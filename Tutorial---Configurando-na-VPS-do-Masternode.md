@@ -23,7 +23,9 @@ virtualenv ./venv
 
 #### Configure o crontab
 Crontab vai executar o Sentinel periódicamente, para isso siga os passos:
+
 1. No terminal, abra o editor do crontab:
+
 $ crontab -e
 
 2. Se for mostrado uma série de opções, aperte ENTER
