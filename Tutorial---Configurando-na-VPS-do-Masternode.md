@@ -14,7 +14,7 @@ sudo apt-get -y install python-virtualenv virtualenv git
 #### Baixe e Instale o Sentinel
 
 Ainda no terminal execute:
-````
+```
 cd ~
 git clone https://github.com/apollomatheus/sentinel.git && cd sentinel
 virtualenv ./venv
