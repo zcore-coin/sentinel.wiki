@@ -43,7 +43,7 @@ Se você usa o zcore.conf em uma pasta personalizada (diferente da padrão do ZC
 altere o sentinel.conf e adicione a linha:
 
 ```
-terracoin_conf=/path/to/zcore.conf
+zcore_conf=/path/to/zcore.conf
 ```
 
 
